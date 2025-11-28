@@ -1,0 +1,31 @@
+Pengertian Search Engine
+
+Apa Itu Search Engine?
+
+Menurut Wikipedia, Search Engine adalah sebuah program komputer tertentu yang khusus difungsikan untuk membantu pengguna dalam mencari berkas-berkas yang tersimpan dalam layanan WorldWideWeb atau news group pada sejumlah jaringan komputer server. Dari penjelasan terkait apa yang dimaksud search engine di atas, kita bisa menarik kesimpulan bahwa search engine sebenarnya tak ada bedanya seperti sebuah website pada umumnya. Hanya saja perannya lebih fokus untuk mengumpulkan sekaligus mengorganisir berbagai informasi di internet berdasarkan kebutuhan para pengguna. Hasil dari halaman pencarian ini kemudian biasa disebut sebagai Search Engine Result Page atau SERP. Posisi dari website yang tampil di halaman SERP sifatnya juga sangat dinamis guna menjaga tingkat relevansi dari konten.
+
+Fungsi Search Engine
+
+Tak bisa dipungkiri, search engine memiliki beragam fungsi yang sangat bermanfaat bagi kehidupan sehari-hari. Misalnya, seperti membantu menemukan informasi tertentu dari laman website serta meningkatkan branding melalui konten yang dikemas menggunakan search engine marketing (SEM) maupun Search engine optimization (SEO). Perlu diketahui, Search Engine Optimization adalah salah satu metode yang sangat populer digunakan untuk mengoptimalkan performa website di mata mesin pencari.
+
+Cara Kerja Search Engine
+
+Konon, cara kerja search engine memanfaatkan program khusus yang kerap disebut sebagai web crawler, robots, atau spider. Kenapa bisa dinamakan sepeti itu? Ya, salah satunya karena konsep jaringan website yang memang memiliki keterhubungan sama seperti jaring laba-laba ketika sudah siap digunakan untuk menangkap serangga. Untuk melakukan perangkingan terkait situs yang layak masuk ke halaman paling atas, Search engine biasanya menggunakan algoritma khusus yang selalu diremajakan secara berkala. Google misalnya, mereka kerap kali melepaskan algoritma binatang seperti Google Penguin, Google Panda, hingga Google Hummingbird untuk semakin mengoptimalkan hasil pencarian. Dengan begitu tingkat persaingan antar blogger maupun web developer menjadi terbuka lebar dan semakin sehat.
+
+Daftar Search Engine
+
+Google
+Yahoo
+Bing
+MSN
+
+Pengertian Media Sosial
+
+Media sosial adalah sebuah media online, dengan para penggunanya bisa dengan mudah berpartisipasi, berbagi, dan menciptakan isi meliputi blog, jejaring sosial, wiki, forum dan dunia virtual. Blog, jejaring sosial dan wiki merupakan bentuk media sosial yang paling umum digunakan oleh masyarakat di seluruh dunia. Andreas Kaplan dan Michael Haenlein mendefinisikan media sosial sebagai sebuah kelompok aplikasi berbasis internet yang dibangun di atas dasar ideology dan teknologi web 2.0 dan yang memungkinkan penciptaan dan pertukaran user-generated content".
+
+Daftar Media Sosial
+
+Facebook
+Twitter
+Instagram
+Path
